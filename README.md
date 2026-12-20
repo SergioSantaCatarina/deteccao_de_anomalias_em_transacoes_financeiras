@@ -14,6 +14,7 @@ Mesmo que este meu trabalho seja basicamente um cópia daquele desenvolvido nas 
 
 ## Instruções Complementares
 Acesse o Notebook contendo o projeto abrindo o arquivo detenccao_de_anomalias_em_transacoes_em_python.ipynb
+Para executar o projeto clique em Open In Colab, no canto superior direito da janela em que o arquivo estiver aberto para ir para o Notebook no Google Colab.
 
 
 
