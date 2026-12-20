@@ -13,6 +13,7 @@ Considerando o meu completo desconhecimento em ciência de dados, confesso minha
 Mesmo que este meu trabalho seja basicamente um cópia daquele desenvolvido nas videoaulas, considero ter adquirido valiosos conhecimentos, melhorando meu conhecimento em Python, adquirindo conceitos e técnicas em ciência de dados e até mesmo o conhecimento do Google Colab: Notebook, desconhecido até então.
 
 ## Instruções Complementares
+Acesse o Notebook contendo o projeto abrindo o arquivo detenccao_de_anomalias_em_transacoes_em_python.ipynb
 
 
 
